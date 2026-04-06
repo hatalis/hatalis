@@ -1,8 +1,4 @@
 <p align="center">
-    <img src="https://www.gocharlie.ai/_astro/logo.ZYqxELrg_ZMAYq9.webp"
-        height="64">
-</p>
-<p align="center">
     <a href="https://www.linkedin.com/in/kostashatalis/">
         <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" />
     </a><a href="https://x.com/kostashatalis">

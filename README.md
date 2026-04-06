@@ -11,8 +11,9 @@
 </p>
 
 # Kostas Hatalis 
-- ⚡ I'm an AI researcher with a PhD from Lehigh University.
-- 🔭 I’m currently working on building an AI startup GoCharlie.ai
+- ⚡ I'm an AI researcher with an ECE PhD from Lehigh University
+- 💼 I currently am an AI consultant for mid size enterprises
+- 🔭 I was the CEO and AI Engineer at the AI startup GoCharlie.ai
 - 💬 Ask me anything about generative AI, multimodal models, RAG, and LLM agents
 <!--
 **hatalis/hatalis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

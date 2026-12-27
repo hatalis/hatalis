@@ -25,7 +25,7 @@ I'm an AI researcher and consultant in Pennsylvania. I study how AI agents remem
 
 ## 🏭 Learn AI by watching it work
 
-I'm a visual learner, so I designed the [AI Field Guide](https://hatalis.github.io/ai-field-guide/): six animated lessons in plain English, made with just HTML and CSS.
+I'm a visual learner, so I designed the [AI Field Guide](https://hatalis.github.io/ai-field-guide/): six lessons in plain English.
 
 | [Token Factory](https://hatalis.github.io/ai-field-guide/token-factory.html) | [How an Agent Works](https://hatalis.github.io/ai-field-guide/how-an-agent-works.html) | [RAG Pipeline](https://hatalis.github.io/ai-field-guide/rag-pipeline.html) |
 | :---: | :---: | :---: |
